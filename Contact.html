@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="auteur" content="Balazs Krausz">
+  <meta name="titel" content="Portfolio van Balazs Krausz">
+  <meta name="keywords" content="Cv, Portfolio, Programmeren, Project, Balazs Krausz">
+  <meta name="descriptie" content="Dit is de portfolio van Balazs Krausz, student graduaat programmeren op Thomas More.">
+  <title>Contact | Balazs Krausz</title>
+  <link rel="icon" type="image/x-icon" href="AfbeeldingenVoorProject/favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css bestanden/Contact.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="AfbeeldingenVoorProject/HomeEmoji.png" alt="Logo" class="nav-logo">
+        <span>Balázs Krausz</span>
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><img src="AfbeeldingenVoorProject/HomeEmoji.png" class="nav-icon">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Ervaring.html"><img src="AfbeeldingenVoorProject/ErvaringenEmoji.png" class="nav-icon">Ervaringen</a></li>
+          <li class="nav-item"><a class="nav-link" href="Hobby'sEnInteresses.html"><img src="AfbeeldingenVoorProject/HobbyEmoji.png" class="nav-icon">Hobby's</a></li>
+          <li class="nav-item"><a class="nav-link" href="Cv.html"><img src="AfbeeldingenVoorProject/CvEmoji.png" class="nav-icon">CV</a></li>
+          <li class="nav-item"><a class="nav-link active" href="Contact.html"><img src="AfbeeldingenVoorProject/ContactEmoji.png" class="nav-icon">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="hero text-center text-white">
+    <div class="hero-content">
+      <h1>Contact</h1>
+      <p>Neem gerust contact met mij op via het formulier hieronder.</p>
+    </div>
+  </section>
+  <div class="container contact-container">
+    <div class="row justify-content-center align-items-start">
+      <div class="col-lg-6 col-md-12 mb-4">
+        <div class="form-section">
+          <h2 class="section-title"><i class="bi bi-envelope"></i> Contacteer mij</h2>
+          <form action="https://tm-statweb.be/forms.php" method="post">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="voornaam">Voornaam *</label>
+                <input type="text" id="voornaam" name="voornaam" placeholder="Voornaam" required>
+              </div>
+              <div class="col-md-6">
+                <label for="achternaam">Achternaam *</label>
+                <input type="text" id="achternaam" name="achternaam" placeholder="Achternaam" required>
+              </div>
+            </div>
+            <div class="mt-3">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="naam@email.com" required>
+            </div>
+            <div class="mt-3">
+              <label for="telefoon">Telefoonnummer</label>
+              <input type="tel" id="telefoon" name="telefoon" placeholder="+32 123 45 67 89">
+            </div>
+            <div class="mt-3">
+              <label for="onderwerp">Onderwerp *</label>
+              <input type="text" id="onderwerp" name="onderwerp" placeholder="Onderwerp" required>
+            </div>
+            <div class="mt-3">
+              <label for="bericht">Bericht *</label>
+              <textarea id="bericht" name="bericht" placeholder="Typ hier je bericht..." required></textarea>
+            </div>
+            <button type="submit">Stuur bericht</button>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-12">
+        <div class="contact-info text-center text-white">
+          <h2 class="section-title"><i class="bi bi-person-lines-fill"></i> Contactinformatie</h2>
+          <div class="info-card">
+            <h4>📧 E-mail</h4>
+            <a href="mailto:krausz.balazs0510@hotmail.com">krausz.balazs0510@hotmail.com</a>
+          </div>
+          <div class="info-card">
+            <h4>📞 Telefoon</h4>
+            <p>+32 467 06 14 77</p>
+          </div>
+          <div class="info-card">
+            <h4>📍 Locatie</h4>
+            <p>Mol, België</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>© 2025 Balazs Krausz — Alle rechten voorbehouden</p>
+    <p>
+      <a href="#" target="_blank">LinkedIn</a> |
+      <a href="https://www.instagram.com/k_baluka_2004" target="_blank">Instagram</a> |
+      <a href="https://github.com/KBaluka" target="_blank">GitHub</a>
+    </p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
